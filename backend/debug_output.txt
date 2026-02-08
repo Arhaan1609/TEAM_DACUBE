@@ -1,0 +1,188 @@
+Status Code: 200
+{
+  "city": "Mumbai",
+  "source": null,
+  "destination": null,
+  "prediction": {
+    "congestion_level": "0",
+    "confidence_score": 100.0,
+    "novelty_score": 0.4104
+  },
+  "forecast": [
+    {
+      "step": "+1h",
+      "hour": 18,
+      "congestion_level": "0",
+      "confidence": 100.0,
+      "is_bottleneck": false
+    },
+    {
+      "step": "+2h",
+      "hour": 19,
+      "congestion_level": "0",
+      "confidence": 99.99,
+      "is_bottleneck": false
+    },
+    {
+      "step": "+3h",
+      "hour": 20,
+      "congestion_level": "0",
+      "confidence": 100.0,
+      "is_bottleneck": false
+    }
+  ],
+  "context": {
+    "weather": {
+      "City": "Mumbai",
+      "Temperature": 25.1,
+      "Condition": "Clear",
+      "WindSpeed": 10.0
+    },
+    "events": {
+      "Incident": "Multiple Events",
+      "Details": {
+        "Name": "Mumbai: Major Accident Averted After Planes Collide on Runway at Mumbai Airport - Lokshahi English News",
+        "Impact": "High",
+        "Location": "Mumbai (General)",
+        "AffectedAreas": [
+          "See news link for details"
+        ],
+        "Source": "Google News",
+        "Link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzgwVE4xb3NfRW12Q3c4bWw4VXptb3FEbnMzRHJmNE4yT3FlTmVyMGswZ19ZZTB3TlpraVIzWTU2VmI1Rm45T1VlZ2RjaXppMF9tVEF6TG1ST191RHZRSlRYYWFTeUxtMWVrbWh3cTdNQVowcWNkRWNwTVB4QkpWQXMtbXl6d2dBS2hHMNIBmgFBVV95cUxOeUIzdjdFS2hxNXY3Y3g0MUdFVm9OV19nZ21valg1Z05MdktXWnlmeVRtTjBKQm9hc0E3aFpET3l6ajF6QVgwTlF3YUw3Tl9peEFnaEtkcmJRZ1FPSXFVbGZyUTh2eWZpelNLdUtzSmVNRjJNb041MkVxWUVaQ2IzSW5LNjA1SHFFYWxDbjVsb3hOeUVySHFnTkxn?oc=5",
+        "Time": "Wed, 04 Feb 2026 05:20:42 GMT",
+        "Events": [
+          {
+            "Name": "Mumbai: Major Accident Averted After Planes Collide on Runway at Mumbai Airport - Lokshahi English News",
+            "Impact": "High",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbzgwVE4xb3NfRW12Q3c4bWw4VXptb3FEbnMzRHJmNE4yT3FlTmVyMGswZ19ZZTB3TlpraVIzWTU2VmI1Rm45T1VlZ2RjaXppMF9tVEF6TG1ST191RHZRSlRYYWFTeUxtMWVrbWh3cTdNQVowcWNkRWNwTVB4QkpWQXMtbXl6d2dBS2hHMNIBmgFBVV95cUxOeUIzdjdFS2hxNXY3Y3g0MUdFVm9OV19nZ21valg1Z05MdktXWnlmeVRtTjBKQm9hc0E3aFpET3l6ajF6QVgwTlF3YUw3Tl9peEFnaEtkcmJRZ1FPSXFVbGZyUTh2eWZpelNLdUtzSmVNRjJNb041MkVxWUVaQ2IzSW5LNjA1SHFFYWxDbjVsb3hOeUVySHFnTkxn?oc=5",
+            "Time": "Wed, 04 Feb 2026 05:20:42 GMT"
+          },
+          {
+            "Name": "Akshay Kumar's vehicle meets with accident in Mumbai's Juhu, auto-rickshaw badly damaged and driver remain - The Economic Times",
+            "Impact": "High",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNkZBYk4yWnFXZ0RzM1dSMGFHRGhQUHpycXdLN1RZa1pWcjJFaGI4QnVJbnh1T1p2WDB4WGF1eXItejNReVU3ZzdSU0NFYUljVEM3Vk56NGc4Wm1VM1V0aW9mR0xDY1lubDdNSGZ6S3ZtNkhWTndDWl9lWGRybkhaT0ZfRTJhLUF1ZDZQa0JsVUV5M2xHOTRJcHJ0MmUxZXRVUzlRYWJqQjJTQ0JFUzg4b0pzN1o2cS0ybTJXeGtURmlPdEpFTUc2Rm5QUHcydDlIZm9haERJYzNSLXRPNHoyMWdKS3N5elFqOC12eGhHZjZzVTg5bFlPSFBmeFVaVlp3QnJnXzVfY0JhYkptTWc1OHpWbi1oLXc0QS1kNmtZdHVqUdIBpwJBVV95cUxPbW84TDJQN0pKcFl0SklHNmJ5bWY1NTA1ZDRYdlBBMzRmc3puS1FqU0VIYmZUR0VEZ2JWa2gtcGc4S2k3U1dmek1MZjU0WlIwbDBOVkVIZFIyemhpUTRlNnl2LWN6SUZRdGNnbkRMZjFLSDdiS3R3c2QtWFhOdzJPeENncG5ncXk0WkpybkdlS0hlZlhIeWpGcklXRElodG9BZnhWVElFZTktSUxXRF9OQU01QURLZ0tQU212WTBqZEI0bEVYcU9lX19MV24tbWhjR3o5WGxyaXBZVmVqWHlqT0RibXp6YmdUWWdGWjkyVnJ1czMwZTU4TXZnUUhib0dLTXJpLUZYcmY3TENyS0RvdEd2RlJqZEhjUDk0UlplS2h5Mk52aGFz?oc=5",
+            "Time": "Tue, 20 Jan 2026 08:00:00 GMT"
+          },
+          {
+            "Name": "T20 World Cup: India vs USA",
+            "Impact": "High",
+            "Location": "Wankhede Stadium (Live Screening)",
+            "AffectedAreas": [
+              "Marine Drive",
+              "Churchgate",
+              "Colaba Causeway"
+            ],
+            "AltRoutes": [
+              "P D'Mello Road",
+              "Fort Area"
+            ],
+            "Source": "Sports RSS",
+            "Time": "Sun, 08 Feb 2026 09:49:53 GMT"
+          },
+          {
+            "Name": "Metro Line 6 Girder Launch",
+            "Impact": "High",
+            "Location": "Andheri East (JVLR)",
+            "AffectedAreas": [
+              "JVLR",
+              "WEH Junction"
+            ],
+            "AltRoutes": [
+              "SV Road",
+              "Link Road"
+            ],
+            "Source": "Traffic Authority",
+            "Time": "Sun, 08 Feb 2026 09:49:53 GMT"
+          },
+          {
+            "Name": "Mumbai-Pune Expressway traffic jam update: Industrialist Sudhir Mehta stuck in 8-hour snarl escapes by cho - The Economic Times",
+            "Impact": "Medium",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPeGdtNmNTZVpuMTJuTkh0X1lJcEVTU1Q2QjlMUTdXSXF0WFdiajk1bHdQTkwxUW9tWVlkRGo4OERWbTNQLWlmbzVydnNFaUJQOXdhS0Fvd0N4TjRYTXhWZnFUR1llZk00SXFkZmlwbkNKM2pfdkNsTHFRaG5tbDdGQV9SWUFtYUE0WVRpeWNNUHpwajBVTnJjMGJTMHNKQl85T1FDRHVPMXVQOHJWRW85azFfdXFGSmZVdmJaTmROamdCNkk3SG1tNnBnV0Z6OHc4SC1uejlMQXdIRlBfV0pzeHV3OVQ2TWFldWd0ek9jRlA2NVk3dlBQREVxM0R3dS1xand4NjRaQlk4VDd6bEwyc3RhVUFIMWRGWFBTRldNV0NFLUJaM1FXWGtmdDNhMTl1OEx1YUpvLS1QSFFRQW1hYXktOTd3d9IBywJBVV95cUxNdUVfUUF6b2dHYnlQRXVtdEg2MUJGODNDYjBHMDNKNFN4X0FKdlJuTFRLWHp2UWstR1NScXc0ZFdOb1RTZDRuVG9fdkhhb2FrSm9jTFNsUWN4YUYzLVRpNmdEVUVvZ0VPejBfWjBxU2otMFVtLXQ2dXJBenV5bG1FRmZIS21PdDBuaU5feVVrdVBqd0NzRGxkTmhpV2JfOEN5eGtVQlMzUmZQZkhoT09fYUtsQWNyR3ByZ2FKRUc1OEdZY1ZYY2NFQUlRSndzWGkzcmo3cGFNZjBYNklYRFBhNDJNYVlUaW4tN2pobVJKYmFabFRXajJVMUlveEFKRzl0Y0ZpaG1sWWMwLXA4bVp0dHYtbmdXdWdVcTUyQzVUVURBeXR2bXVhdUNDMDF4RFdvOEw0MWFjb0JKc1VTUVJpQlNDeXRhUnVVdWpv?oc=5",
+            "Time": "Thu, 05 Feb 2026 02:45:31 GMT"
+          },
+          {
+            "Name": "Watch: Drone Footage Shows Full Extent Of Massive Mumbai-Pune Expressway Traffic Jam - NDTV",
+            "Impact": "Medium",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTlFCb05KeDNLZXluYU80VnhzVHVvTzlKemxTaGxYb1VJbXRvWlkxRFZISHVpYnVKS2liVkhReGRES2lBWm45SDc2YkJoVGhoOVhsWkRMT01laDItZWRrMmdoaG9fdWlremZyRXgyVnp1SmRmaWtVMzBjMjFOV0R1czVxV25ZODVKVlUwSDlmQTFscnhfM2xvNGdpRlpKWF8xYmlWaWQ3VzZINDdmZUV3N1h0WlhaMWhXQk9UQ1IwdF9Wd9IBygFBVV95cUxOQWJRVVpCRVY5TDdUbEtBRzNzazl2TVg5NFp2UHpSdFh1UHUwYVo4TzdvekpocWNEaWJ2MlBKT2NmT1hkQ1VFYW1wQnc5cEtmTnd2ZGVCT0U1dW5BUS1ZY0Fvbl9mX0lyYXh4YmJQeFE0a1J5RFZYV0JKZHFSQjlTSWlOX2thZ25DcTVTV0U3cmpKN1VXbElCQW45N3ZrdER1OGp2SnZtMTgxMWFjemM4eHVVV3JyemhneV8yWFF3bm1aQkFQYW9KaHNB?oc=5",
+            "Time": "Thu, 05 Feb 2026 05:57:02 GMT"
+          },
+          {
+            "Name": "Mumbai road crash: Auto driver hurt as Mercedes collides with Akshay Kumar\u2019s escort vehicle; driver hospi - The Times of India",
+            "Impact": "Low",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNNTlzcXV1RHp3OG1PSEFtWGtOeUJMbThBZHJPcF9DY3IxZ3I0a1M2LUk2RE5sS25FRTA1R1pDOE5fX2xLTkVBR25KcXFMb3JYVEoxT1ZRcHhEQ2E4RHJNOU5EM1g0dWE2Qkc4Y0ltTlVpbnRwdkF0WVowSXBpUl9pTHNjSzUtZWN4b3NtSUNDcjBfclBQU0QxOTdNSGtXanlBN1pjWnhja083dkp5ZFl1QzBiOTlCS2xkMVBpZGo2RnU3MV9JdkRHcXA1VE0xdHZETktuRzhWWURKYWgtYi1HR0xyLXE4RmxDREFrR2VNSHhCa0tqWWx0TzVMeGR1QnVmSndOY3B3c0XSAY4CQVVfeXFMUEFWQTUyUFpERzVKZzdJcVY2TGdfSmVqR3ROXzB0ZTg5VXBBM3JJcFgwalhOZzBjYk5JOEVocU9hLVlxWXNJQWRfNmdOeWpHZGphR0VfdWVBYnRmX2l3TWpqZTFqWHJxY1VzNldmUlJLN05yU1ZiV2N5XzhVOGxnVllEaDNQcUpNUGstVmJ5R0ROYVZOcnVldXhaeEhPRUtQVUEzc3VXMnl2X3RDems0XzUxWFE4VTZHZlFhbC11NS1PVnRIOHBubUVVTHM1NWJBaEpsNDJUc29NQmVCSUdybUpXVE9FR2gxRGdKWlN5MDVmcHpJTUM1c0gwMXRFRHpCdkRyY01oU2VmVGdyNEFn?oc=5",
+            "Time": "Tue, 20 Jan 2026 08:00:00 GMT"
+          },
+          {
+            "Name": "Maratha protest enters Day 4: Mumbai traffic police issue traffic advisory. Check road closures, diversions - The Indian Express",
+            "Impact": "Medium",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOTlKa3AwRW5tX3hHYkVOWUlSMVhmMzNMNHRlN0FvZ3ZzLVM2Wlk0bks5WXBLR0kzUG5zS0h3dVhPZVg1ZlpRaDRTTVZjQ3BDMy1jT0xqS0JmTkFTZXZ2bmFiWUx4bDFTeTh1RTRlMVZtQUNhTm5MWWlBbm5sbXJBMXVFNHVZY2w4SkJScWJ4b3U0dTdVZWVIWE9vMFFac2J5WVFyYWQ1ZThKZTVqTWg0a20zbzJ4YUxHZEZMOXBiQ1pLdDAzUlFLSkxYTjhHLXNKWUE2VnZtWVRsZVHSAeIBQVVfeXFMTkxwZnlnZ3BRaUl1X2JUSGlHYnBrQjJCMUhBYW9HZGd1U0lBd2o2WUpJR0xTaUpvSzQ3aTJ4QnlLdWZQdTlEMU1OblFhbDJwa2dYZnN2TFZtTHVOT1JzOXZ5d25jTE5DVkJqaGNKODZudWhSbXFCTWlGWkZIcXFsODNWaGdMcmdmLW5WYVR5ZVhIYlRLdXR5NjU3dXVsdTRQbGxkNUh2X2FPdkF6TGNsbEhpM2NrWkNMZEsyOTEtdkVySTRHbE54ZzFiWkViTUVibWJJckpCZEdTbWpaQ3p4TnBjUQ?oc=5",
+            "Time": "Mon, 01 Sep 2025 07:00:00 GMT"
+          },
+          {
+            "Name": "Traffic Restrictions on Mumbai\u2013Ahmedabad Highway Ahead of Palghar \u2018Long March\u2019 - DeshGujarat",
+            "Impact": "Medium",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdlQwQmZyRXY3b0JtT3ZhZjFibWlvUXpUSmQxMDBiQUxBel9oYTZOcVhRSF92WjlXc0N5cUtCeVJvYlVSS2NsUFJURlFzTnJOVzhISlpVUTVIV1EzclJ5NGtnNk1mdUlTZnU5NEJBaVZCOUJFYzl1Sk9hNDhoWGdaTFpQamZiM21SQmtzTzExemVxazYtY251YkRCSkhyaWNDZF9Hc25FclNzZjJ4VFQzRm5B?oc=5",
+            "Time": "Sun, 18 Jan 2026 08:00:00 GMT"
+          },
+          {
+            "Name": "Maratha quota protest: Mumbai on edge; traffic chokes CSMT, buses stuck for hours - The Times of India",
+            "Impact": "Medium",
+            "Location": "Mumbai (General)",
+            "AffectedAreas": [
+              "See news link for details"
+            ],
+            "Source": "Google News",
+            "Link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlhiOGRNazlBel9xS0FHMjN0cTB6Q1VUb1pqUE1wR2dzU1V1TTFJSmxVbVJQSmktM0lsdXBoTzdSMDVRRzQyckhMN0JXSS1YR0xkZHN0VXRkUGhsVlFRcll3VVoxMktUajFJQU50S2c5QXdueVd1YkVUYUszMkQ3eXpnRlVHUUpQbE51aTNZTG9QbXpYci1UN09rUjdZWFFVcHJyMFpVWnV4Ymstbml1aXZTRXpSV2VUVEpnek1NUGowOVZLcW1qbHdfTnNrRVVnSU1hV0NfUi1hdDEwenhwVlZseC1MdWvSAewBQVVfeXFMTjJ0VFRuOFhfZkRUcFUxUUs5VmpUSDRTRFNlSjJ0dGpJRFFiUXJGQzh0QXFRWVNmR042M1pIdVNxWWtMa25fbHJMMlZ1eVFUY1lGNGRQcjZvZk9JVVF5eVRYRkJWODQ1eGlnNzc4NHdpMXhXSEhwWkpiMWVCdXI5WVpCZVMxamtnY2hkUEdZaFpfZEtBQkprWUc3dnEtQ3VzWV9WUFgzV0hPSVRtRkwwTnpFRWc4OHVwbnRWYWVWV0pOTEpmQi1tcHBQT25RMHJHNy1tRjZDTWZqWER6QjZDQjRycUZEOFJtQzBHXzA?oc=5",
+            "Time": "Fri, 29 Aug 2025 07:00:00 GMT"
+          }
+        ]
+      }
+    },
+    "event_impact_score": 0.8
+  },
+  "live_data": {
+    "current_speed": 36.94,
+    "current_volume": 2978
+  },
+  "analysis": {
+    "unique_insight": false,
+    "insight_message": "Standard traffic patterns."
+  }
+}
+[ERROR] 'smart_analysis' field MISSING.
+[SUCCESS] 'forecast' field found.
